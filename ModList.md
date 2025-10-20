@@ -1,51 +1,51 @@
-|                       模组名称                       |                                             链接                                             |
-| :--------------------------------------------------: | :------------------------------------------------------------------------------------------: |
-|     AchievementOptimizer-fabric-1.21.1-1.2.0.jar     |      [CurseForge](https://www.curseforge.com/minecraft/mc-mods/achievements-optimizer)       |
-|        AdvancedBackups-fabric-1.21-3.6.4.jar         |          [Modrinth](https://modrinth.com/plugin/advanced-backups/version/LZPPsnJE)           |
-|           almanac-1.21.x-fabric-1.0.2.jar            |                    [Modrinth](https://modrinth.com/mod/almanac/versions)                     |
-|            architectury-13.0.8-fabric.jar            |                [Modrinth](https://modrinth.com/mod/architectury-api/versions)                |
-|                bluemap-5.5-fabric.jar                |           [GitHub Releases](https://github.com/BlueMap-Minecraft/BlueMap/releases)           |
-|      c2me-fabric-mc1.21.1-0.3.0+alpha.0.307.jar      |                  [Modrinth](https://modrinth.com/mod/c2me-fabric/versions)                   |
-|            carpet-extra-1.21-1.4.148.jar             |           [CurseForge](https://www.curseforge.com/minecraft/mc-mods/carpet-extra)            |
-|       carpet-tis-addition-v1.65.0-mc1.21.1.jar       | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/carpet-tis-addition/files/4610741) |
-|           ChatImage-1.3.0+1.21+fabric.jar            |                   [Modrinth](https://modrinth.com/mod/chatimage/versions)                    |
-|                  Chunky-1.4.16.jar                   |                   [Modrinth](https://modrinth.com/plugin/chunky/versions)                    |
-|           cloth-config-15.0.140-fabric.jar           |                  [Modrinth](https://modrinth.com/mod/cloth-config/versions)                  |
-|               Debugify-1.21.1+1.0.jar                |                    [Modrinth](https://modrinth.com/mod/debugify/versions)                    |
-|              easyauth-mc1.21-3.0.25.jar              |                    [Modrinth](https://modrinth.com/mod/easyauth/versions)                    |
-|            fabric-api-0.110.0+1.21.1.jar             |                   [Modrinth](https://modrinth.com/mod/fabric-api/versions)                   |
-|        fabric-carpet-1.21-1.4.147+v240613.jar        |                 [Modrinth](https://modrinth.com/mod/fabric-carpet/versions)                  |
-|    fabric-language-kotlin-1.13.0+kotlin.2.1.0.jar    |             [Modrinth](https://modrinth.com/mod/fabric-language-kotlin/versions)             |
-|            Floodgate-Fabric-2.2.4-b38.jar            |                [Modrinth](https://modrinth.com/mod/floodgate-fabric/versions)                |
-|           fuji-6.1.0-29f6a46a02-mc1.21.jar           |                      [Modrinth](https://modrinth.com/mod/fuji/versions)                      |
-|      fullstackwatchdog-1.0.1+1.19.2-fabric.jar       |               [Modrinth](https://modrinth.com/mod/fullstackwatchdog/versions)                |
-|      geyser-fabric-Geyser-Fabric-2.4.4-b705.jar      |                [Modrinth](https://modrinth.com/plugin/geyser-fabric/versions)                |
-|  gugle-carpet-addition-mc1.21.1-2.9.0+build.84.jar   |             [Modrinth](https://modrinth.com/mod/gugle-carpet-addition/versions)              |
-|              InvView-1.4.15-1.20.5+.jar              |                    [Modrinth](https://modrinth.com/mod/invview/versions)                     |
-|            Jade-1.21.1-Fabric-15.9.1.jar             |                      [Modrinth](https://modrinth.com/mod/jade/versions)                      |
-|                  krypton-0.2.8.jar                   |                    [Modrinth](https://modrinth.com/mod/krypton/versions)                     |
-|         letmedespawn-1.21.x-fabric-1.4.4.jar         |                [Modrinth](https://modrinth.com/plugin/letmedespawn/versions)                 |
-|          litematica-fabric-1.21-0.19.53.jar          |                   [Modrinth](https://modrinth.com/mod/litematica/versions)                   |
-| lithium-fabric-0.14.3-snapshot+mc1.21.1-build.92.jar |                    [Modrinth](https://modrinth.com/mod/lithium/versions)                     |
-|             LuckPerms-Fabric-5.4.140.jar             |              [Modrinth](https://modrinth.com/plugin/luckperms-fabric/versions)               |
-|            malilib-fabric-1.21-0.21.4.jar            |                    [Modrinth](https://modrinth.com/mod/malilib/versions)                     |
-|         messagebridgefabric-1.0-SNAPSHOT.jar         |              [Modrinth](https://modrinth.com/mod/messagebridgefabric/versions)               |
-|          minimotd-fabric-mc1.21.1-2.1.3.jar          |                  [Modrinth](https://modrinth.com/plugin/minimotd/versions)                   |
-|         modernfix-fabric-5.19.6+mc1.21.1.jar         |                   [Modrinth](https://modrinth.com/mod/modernfix/versions)                    |
-|          Necronomicon-Fabric-1.6.0+1.21.jar          |                  [Modrinth](https://modrinth.com/mod/necronomicon/versions)                  |
-|            Neruina-2.2.6-fabric+1.21.jar             |                    [Modrinth](https://modrinth.com/mod/neruina/versions)                     |
-|        NoChatReports-FABRIC-1.21.1-v2.9.1.jar        |                 [Modrinth](https://modrinth.com/mod/nochatreports/versions)                  |
-|        noisium-fabric-2.3.0+mc1.21-1.21.1.jar        |                    [Modrinth](https://modrinth.com/mod/noisium/versions)                     |
-|     packetfixer-fabric-1.4.2-1.21-to-1.21.3.jar      |                  [Modrinth](https://modrinth.com/mod/packetfixer/versions)                   |
-|          servercore-fabric-1.5.5+1.21.1.jar          |                   [Modrinth](https://modrinth.com/mod/servercore/versions)                   |
-|            servux-fabric-1.21-0.3.10.jar             |                     [Modrinth](https://modrinth.com/mod/servux/versions)                     |
-|          skinrestorer-2.2.0+1.21-fabric.jar          |                  [Modrinth](https://modrinth.com/mod/skinrestorer/versions)                  |
-|              spark-1.10.109-fabric.jar               |                     [Modrinth](https://modrinth.com/mod/spark/versions)                      |
-|           styledplayerlist-3.5.1+1.21.jar            |                [Modrinth](https://modrinth.com/mod/styledplayerlist/versions)                |
-|            styled-sidebars-1.5.0+1.21.jar            |                [Modrinth](https://modrinth.com/mod/styled-sidebars/versions)                 |
-|                tt20-0.7.0+mc1.21.jar                 |                      [Modrinth](https://modrinth.com/mod/tt20/versions)                      |
-|           ViaBackwards-5.2.1-SNAPSHOT.jar            |                [Modrinth](https://modrinth.com/plugin/viabackwards/versions)                 |
-|             ViaFabric-0.4.15+84-main.jar             |                   [Modrinth](https://modrinth.com/mod/viafabric/versions)                    |
-|            ViaVersion-5.2.1-SNAPSHOT.jar             |                 [Modrinth](https://modrinth.com/plugin/viaversion/versions)                  |
-|               worldedit-mod-7.3.8.jar                |                [Modrinth](https://modrinth.com/plugin/worldedit-mod/versions)                |
-|      YetAnotherConfigLib-3.6.2+1.21-fabric.jar       |              [Modrinth](https://modrinth.com/mod/yetanotherconfiglib/versions)               |
+|                       模组名称                       |                                       链接                                        | 功能描述及安装要求                                                                                         |
+| :--------------------------------------------------: | :-------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------------------- |
+|     AchievementOptimizer-fabric-1.21.1-1.2.0.jar     | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/achievements-optimizer) | 提升物品成就和进度的处理性能，减少不必要的背包扫描，提高整体性能。仅需在客户端安装，无需服务端。           |
+|        AdvancedBackups-fabric-1.21-3.6.4.jar         |             [Modrinth](https://modrinth.com/plugin/advanced-backups)              | 提供强大且可配置的备份功能，支持命令行恢复工具，适用于多种Minecraft版本和模组加载器。仅需在服务端安装。    |
+|           almanac-1.21.x-fabric-1.0.2.jar            |                   [Modrinth](https://modrinth.com/mod/almanac)                    | 用于多个模组之间共享代码的库，减少重复代码，提高性能。仅需在客户端安装。                                   |
+|            architectury-13.0.8-fabric.jar            |               [Modrinth](https://modrinth.com/mod/architectury-api)               | 提供跨加载器的API，简化多平台模组开发。仅需在客户端安装。                                                  |
+|                bluemap-5.5-fabric.jar                |     [GitHub Releases](https://github.com/BlueMap-Minecraft/BlueMap/releases)      | 生成Minecraft世界的3D地图，并在浏览器中显示。可作为Fabric模组、Spigot/Paper插件或独立工具使用。            |
+|      c2me-fabric-mc1.21.1-0.3.0+alpha.0.307.jar      |                 [Modrinth](https://modrinth.com/mod/c2me-fabric)                  | 提高区块生成、I/O和加载性能，利用多核处理器。仅需在客户端安装。                                            |
+|            carpet-extra-1.21-1.4.148.jar             |      [CurseForge](https://www.curseforge.com/minecraft/mc-mods/carpet-extra)      | 为Carpet模组添加额外功能，如新的分配器行为和资源获取方式。需与Carpet模组一起使用，客户端和服务端均需安装。 |
+|       carpet-tis-addition-v1.65.0-mc1.21.1.jar       |             [Modrinth](https://modrinth.com/mod/carpet-tis-addition)              | Carpet模组的扩展，提供有用的工具和功能。需与Carpet模组一起使用，客户端和服务端均需安装。                   |
+|           ChatImage-1.3.0+1.21+fabric.jar            |                  [Modrinth](https://modrinth.com/mod/chatimage)                   | 允许在聊天中显示图片。仅需在客户端安装。                                                                   |
+|                  Chunky-1.4.16.jar                   |                  [Modrinth](https://modrinth.com/plugin/chunky)                   | 用于生成Minecraft世界的预生成区块。仅需在服务端安装。                                                      |
+|           cloth-config-15.0.140-fabric.jar           |                 [Modrinth](https://modrinth.com/mod/cloth-config)                 | 提供配置界面支持的库，供其他模组使用。仅需在客户端安装。                                                   |
+|               Debugify-1.21.1+1.0.jar                |                   [Modrinth](https://modrinth.com/mod/debugify)                   | 提供调试信息，帮助开发者诊断问题。仅需在客户端安装。                                                       |
+|              easyauth-mc1.21-3.0.25.jar              |                   [Modrinth](https://modrinth.com/mod/easyauth)                   | 提供简单的身份验证系统。仅需在服务端安装。                                                                 |
+|            fabric-api-0.110.0+1.21.1.jar             |                  [Modrinth](https://modrinth.com/mod/fabric-api)                  | Fabric模组加载器的核心库，其他模组的依赖。仅需在客户端安装。                                               |
+|        fabric-carpet-1.21-1.4.147+v240613.jar        |                [Modrinth](https://modrinth.com/mod/fabric-carpet)                 | 提供Carpet模组的核心功能。仅需在客户端安装。                                                               |
+|    fabric-language-kotlin-1.13.0+kotlin.2.1.0.jar    |            [Modrinth](https://modrinth.com/mod/fabric-language-kotlin)            | 提供Kotlin语言支持的库。仅需在客户端安装。                                                                 |
+|            Floodgate-Fabric-2.2.4-b38.jar            |               [Modrinth](https://modrinth.com/mod/floodgate-fabric)               | 允许Bedrock玩家连接到Java服务器。仅需在服务端安装。                                                        |
+|           fuji-6.1.0-29f6a46a02-mc1.21.jar           |                     [Modrinth](https://modrinth.com/mod/fuji)                     | 提供一系列实用功能，如传送、背包管理等。仅需在客户端安装。                                                 |
+|      fullstackwatchdog-1.0.1+1.19.2-fabric.jar       |              [Modrinth](https://modrinth.com/mod/fullstackwatchdog)               | 监控服务器性能，防止过载。仅需在服务端安装。                                                               |
+|      geyser-fabric-Geyser-Fabric-2.4.4-b705.jar      |               [Modrinth](https://modrinth.com/plugin/geyser-fabric)               | 允许Bedrock玩家连接到Java服务器。仅需在服务端安装。                                                        |
+|  gugle-carpet-addition-mc1.21.1-2.9.0+build.84.jar   |            [Modrinth](https://modrinth.com/mod/gugle-carpet-addition)             | Carpet模组的扩展，提供额外功能。需与Carpet模组一起使用，客户端和服务端均需安装。                           |
+|              InvView-1.4.15-1.20.5+.jar              |                   [Modrinth](https://modrinth.com/mod/invview)                    | 在背包中查看其他玩家的物品。仅需在客户端安装。                                                             |
+|            Jade-1.21.1-Fabric-15.9.1.jar             |                     [Modrinth](https://modrinth.com/mod/jade)                     | 提供物品信息的可视化界面。仅需在客户端安装。                                                               |
+|                  krypton-0.2.8.jar                   |                   [Modrinth](https://modrinth.com/mod/krypton)                    | 提高网络性能，减少延迟。仅需在服务端安装。                                                                 |
+|         letmedespawn-1.21.x-fabric-1.4.4.jar         |               [Modrinth](https://modrinth.com/plugin/letmedespawn)                | 允许实体在生成后立即消失。仅需在服务端安装。                                                               |
+|          litematica-fabric-1.21-0.19.53.jar          |                  [Modrinth](https://modrinth.com/mod/litematica)                  | 提供结构预览和构建辅助功能。仅需在客户端安装。                                                             |
+| lithium-fabric-0.14.3-snapshot+mc1.21.1-build.92.jar |                   [Modrinth](https://modrinth.com/mod/lithium)                    | 优化性能，减少延迟。仅需在客户端安装。                                                                     |
+|             LuckPerms-Fabric-5.4.140.jar             |             [Modrinth](https://modrinth.com/plugin/luckperms-fabric)              | 提供权限管理系统。仅需在服务端安装。                                                                       |
+|            malilib-fabric-1.21-0.21.4.jar            |                   [Modrinth](https://modrinth.com/mod/malilib)                    | 提供模组开发所需的库。仅需在客户端安装。                                                                   |
+|         messagebridgefabric-1.0-SNAPSHOT.jar         |             [Modrinth](https://modrinth.com/mod/messagebridgefabric)              | 提供消息桥接功能。仅需在服务端安装。                                                                       |
+|          minimotd-fabric-mc1.21.1-2.1.3.jar          |                 [Modrinth](https://modrinth.com/plugin/minimotd)                  | 自定义服务器的MOTD。仅需在服务端安装。                                                                     |
+|         modernfix-fabric-5.19.6+mc1.21.1.jar         |                  [Modrinth](https://modrinth.com/mod/modernfix)                   | 修复Minecraft中的现代问题。仅需在客户端安装。                                                              |
+|          Necronomicon-Fabric-1.6.0+1.21.jar          |                 [Modrinth](https://modrinth.com/mod/necronomicon)                 | 提供API供其他模组使用。仅需在客户端安装。                                                                  |
+|            Neruina-2.2.6-fabric+1.21.jar             |                   [Modrinth](https://modrinth.com/mod/neruina)                    | 修复实体更新问题。仅需在客户端安装。                                                                       |
+|        NoChatReports-FABRIC-1.21.1-v2.9.1.jar        |                [Modrinth](https://modrinth.com/mod/nochatreports)                 | 禁用聊天报告功能。仅需在客户端安装。                                                                       |
+|        noisium-fabric-2.3.0+mc1.21-1.21.1.jar        |                   [Modrinth](https://modrinth.com/mod/noisium)                    | 降低游戏中的噪                                                                                             |
+|     packetfixer-fabric-1.4.2-1.21-to-1.21.3.jar      |                 [Modrinth](https://modrinth.com/mod/packetfixer)                  | 修复在不同Minecraft版本之间的网络数据包问题。仅需在服务端安装。                                            |
+|          servercore-fabric-1.5.5+1.21.1.jar          |                  [Modrinth](https://modrinth.com/mod/servercore)                  | 服务器性能优化和修复核心问题。仅需在服务端安装。                                                           |
+|            servux-fabric-1.21-0.3.10.jar             |                    [Modrinth](https://modrinth.com/mod/servux)                    | 提供服务端工具和管理功能。仅需在服务端安装。                                                               |
+|          skinrestorer-2.2.0+1.21-fabric.jar          |                 [Modrinth](https://modrinth.com/mod/skinrestorer)                 | 恢复Minecraft中的玩家皮肤。仅需在服务端安装。                                                              |
+|              spark-1.10.109-fabric.jar               |                    [Modrinth](https://modrinth.com/mod/spark)                     | 性能分析工具，帮助开发者检测性能瓶颈。仅需在服务端安装。                                                   |
+|           styledplayerlist-3.5.1+1.21.jar            |               [Modrinth](https://modrinth.com/mod/styledplayerlist)               | 自定义玩家列表的样式，增强游戏的界面美感。仅需在客户端安装。                                               |
+|            styled-sidebars-1.5.0+1.21.jar            |               [Modrinth](https://modrinth.com/mod/styled-sidebars)                | 自定义侧边栏样式，提升UI体验。仅需在客户端安装。                                                           |
+|                tt20-0.7.0+mc1.21.jar                 |                     [Modrinth](https://modrinth.com/mod/tt20)                     | 修复TPS（每秒刻）问题，提高服务器性能。仅需在服务端安装。                                                  |
+|           ViaBackwards-5.2.1-SNAPSHOT.jar            |               [Modrinth](https://modrinth.com/plugin/viabackwards)                | 使服务器兼容旧版本的客户端连接。仅需在服务端安装。                                                         |
+|             ViaFabric-0.4.15+84-main.jar             |                  [Modrinth](https://modrinth.com/mod/viafabric)                   | 使Fabric加载器支持跨版本客户端连接。仅需在服务端安装。                                                     |
+|            ViaVersion-5.2.1-SNAPSHOT.jar             |                [Modrinth](https://modrinth.com/plugin/viaversion)                 | 使服务器支持多个客户端版本连接。仅需在服务端安装。                                                         |
+|               worldedit-mod-7.3.8.jar                |               [Modrinth](https://modrinth.com/plugin/worldedit-mod)               | 强大的Minecraft世界编辑工具，适用于服务器管理。仅需在服务端安装。                                          |
+|      YetAnotherConfigLib-3.6.2+1.21-fabric.jar       |             [Modrinth](https://modrinth.com/mod/yetanotherconfiglib)              | 提供配置支持的库，供其他模组使用。仅需在客户端安装。                                                       |
