@@ -72,6 +72,6 @@ A：联系服务器管理员使用 `/auth update 用户ID 新密码` 修改。
 
 ## 📞 技术支持
 
-如遇其他问题，请联系 [NBTCA](malto:contact@nbtca.space)，或前往[Issues](https://github.com/nbtca/Minecraft/issues)提交反馈。
+如遇其他问题，请联系 [NBTCA](mailto:contact@nbtca.space)，或前往[Issues](https://github.com/nbtca/Minecraft/issues)提交反馈。
 
 ---
