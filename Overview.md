@@ -5,3 +5,5 @@
 使用的模组加载器是[Fabric](https://fabricmc.net/)
 
 支持离线玩家游玩
+
+欢迎各位来玩！
